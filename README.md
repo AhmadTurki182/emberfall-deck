@@ -4,7 +4,7 @@
 ![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/AhmadTurki182/emberfall-deck/rank.svg)
 ![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/AhmadTurki182/emberfall-deck/reward.svg)
 
-[Play the bounty on make.fun](https://make.fun/c/best-roguelike-deckbuilder-game-20261212-1600)
+[Play the bounty on make.fun](https://make.fun/c/best-roguelike-deckbuilder-game-20261212-1600) · [Bounty page](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
 
 **Emberfall Deck** is an original roguelike deckbuilder. You are the last
 Emberkeeper, carrying a living ember through the Ashen Wilds. Build a deck of
